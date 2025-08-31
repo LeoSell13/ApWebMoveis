@@ -1,0 +1,87 @@
+/* Reset simples */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;color:#222;background:#f7f7fb}
+.container{max-width:1000px;margin:0 auto;padding:2rem}
+
+
+/* Header / nav */
+.site-header{background:#fff;border-bottom:1px solid rgba(0,0,0,.06);position:sticky;top:0;z-index:30}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem}
+.brand{font-weight:700;color:#111;text-decoration:none;font-size:1.1rem}
+.main-nav{display:flex;gap:.5rem;align-items:center}
+.nav-link{padding:.6rem .8rem;border-radius:8px;text-decoration:none;color:#333;font-weight:600}
+.nav-link:hover{background:rgba(0,0,0,.04)}
+.cta{background:#0b66ff;color:#fff}
+.cta:hover{opacity:.95}
+
+
+/* Hero */
+.hero{padding:3.5rem 0;background:linear-gradient(180deg,#fff,#f3f6ff)}
+.hero .lead{margin-top:.5rem;color:#444}
+.actions{margin-top:1rem}
+.button{display:inline-block;padding:.6rem 1rem;border-radius:10px;text-decoration:none;border:none;background:#0b66ff;color:#fff;font-weight:700}
+.button.ghost{background:transparent;border:2px solid rgba(11,102,255,.12);color:#0b66ff}
+
+
+/* Highlights */
+.highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin-top:1.5rem;padding-bottom:1.5rem}
+.highlights article{background:#fff;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(12,22,55,.03)}
+
+
+/* layout da pagina */
+.page{padding:2rem 0;background:transparent}
+.timeline{list-style:none;display:flex;flex-direction:column;gap:1rem;padding-left:0}
+.projects{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.projects li{background:#fff;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(12,22,55,.03)}
+
+
+/* forma */
+.contact-form{max-width:640px;background:#fff;padding:1rem;border-radius:10px;box-shadow:0 10px 30px rgba(2,6,23,.04)}
+.contact-form label{display:block;font-weight:700;margin-top:.8rem}
+.contact-form input,.contact-form textarea{width:100%;padding:.7rem;border-radius:8px;border:1px solid #d8dbe6;margin-top:.4rem}
+.contact-form button{margin-top:1rem}
+
+
+/* Footer */
+.site-footer{margin-top:2rem;padding:1.5rem 0;color:#666}
+.small-link{font-size:.85rem;color:#888}
+
+
+/* Responsividade */
+@media (max-width:720px){
+.site-header .container{padding:0.75rem 1rem}
+.main-nav{gap:.25rem}
+.brand{font-size:.98rem}
+}
+
+
+/* Acessibilidade — foco */
+.nav-link:focus,.button:focus,input:focus,textarea:focus{outline:3px solid rgba(11,102,255,.18);outline-offset:2px}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero-flex {
+  display: flex;
+  align-items: center;       /* centraliza verticalmente */
+  justify-content: center;   /* centraliza horizontalmente */
+  gap: 2rem;                 /* espaço entre texto e imagem */
+  margin-bottom: 2rem;
+}
+
+.hero-flex h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;         /* garante que a foto não deforme */
+  border-radius: 50%;        /* deixa redonda */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
